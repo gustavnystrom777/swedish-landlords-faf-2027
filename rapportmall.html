@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Belåning och marginaler hos hyresvärdar • FAF 2027</title>
+<style>
+*{box-sizing:border-box}body{--ink:#132e35;--teal:#086956;--muted:#4b6568;--line:#cddbd6;margin:0;color:var(--ink);background:#f6f7f3;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{max-width:1280px;margin:auto;padding:0 34px}
+header{background:#102f35;color:#fff;padding:22px 0 34px}nav,.bar,.actions,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav{justify-content:space-between;font-size:13px;border-bottom:1px solid #406068;padding-bottom:14px}nav a{color:#c8e8d8}a{color:var(--teal);text-underline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(31px,4.2vw,56px)/1.1 Georgia,serif;letter-spacing:-.03em;padding:24px 0 12px}header p{color:#d0e4df;max-width:930px}h2{font-size:23px;line-height:1.28;letter-spacing:-.026em}
+small,.muted,figcaption{color:var(--muted);font-size:13px;line-height:1.5}label{color:var(--muted);display:grid;gap:4px;font-size:12px;font-weight:650}button,input,select{min-width:0;border:1px solid #b5c9c4;color:var(--ink);font:500 14px system-ui;border-radius:6px;padding:9px 11px;background:white;min-height:40px;max-width:100%}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--teal);background:#edf5ee}input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid #c36c29;outline-offset:1px}
+.bright{background:var(--teal);color:white;border-color:var(--teal)}.bright:hover{background:#125346}
+.bar{margin:21px 0 16px;align-items:end}.bar label{flex:1;min-width:132px}.bar label.wide{flex:1.55;min-width:214px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+article,.card,details{background:white;border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}.card{padding:16px 19px}.card b{display:block;font:normal 33px/1.35 Georgia,serif;color:#124c43}.card span{font-size:13px;font-weight:600}
+.grid{display:grid;grid-template-columns:1.95fr 1fr;gap:14px;margin:14px 0}
+.actions{justify-content:space-between}.legend{gap:20px;font-size:12px;margin:14px 0 4px;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:100%;margin-right:5px;background:#128074}.rust{background:#b75a28;border-radius:0;transform:rotate(45deg)}.line{display:inline-block;width:19px;border-top:2px dashed #c86a26;margin:0 6px 3px 0}
+#svg{display:block;width:100%;overflow:visible}#svg circle{cursor:pointer}#svg circle:hover{fill:#ea872d;stroke:#9b5012;stroke-width:2}
+#tip{position:fixed;z-index:9;background:#12373c;color:white;font-size:13px;padding:11px 15px;border-radius:8px;max-width:300px;pointer-events:none;box-shadow:0 3px 8px #19353522}button.mini{font-size:12px;min-height:32px;padding:6px 10px}
+.scroll{overflow:auto;max-height:590px}table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;white-space:nowrap}th,td{text-align:right;padding:8px;border-bottom:1px solid #e1e9e6}th{position:sticky;top:0;background:#edf3ef;font-size:12px;color:#294a46;z-index:2}th:first-child,td:first-child{text-align:left}td:first-child{padding-left:6px}th:first-child{padding-left:8px}
+#list td:first-child,#list th:first-child{position:sticky;left:0;max-width:min(310px,42vw);white-space:normal;z-index:1;background:white}#list th:first-child{z-index:4;background:#edf3ef}#list tr:hover td{background:#f2f7f4;cursor:pointer}#list td:first-child button,th button{border:0;min-height:0;padding:0;font-weight:600;font-size:inherit;color:#126454;text-align:left;background:none}
+#list td:first-child button:hover{text-decoration:underline}#list td{text-align:right}#list td:first-child{text-align:left}
+#display{min-height:0;margin-bottom:12px}#groups td,#groups th{padding:8px 6px}#groups{margin:14px 0}.sep{border-top:1px solid var(--line);padding-top:13px;margin-top:12px}#insight{margin:16px 0 10px;font-size:15px}.minihead{color:#8ed6bc;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+#bench{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:14px}summary{cursor:pointer;font-weight:650}details{margin-top:14px}details p{max-width:96ch;margin-top:13px}#register{margin-top:14px}#register .bar{margin:12px 0}#count{margin:6px 0 12px}footer{padding:22px 0 42px}
+dialog{border:none;border-radius:12px;color:var(--ink);padding:24px;width:min(805px,95vw);max-height:90vh}dialog::backdrop{background:#08262bbb}dialog .actions{flex-wrap:nowrap;align-items:start}dialog h2{overflow-wrap:anywhere}dialog p{margin:7px 0 12px}dialog a{display:inline-block;margin:0 6px 4px 0}dialog .scroll{max-height:none}#close{flex-shrink:0}#facts{margin:12px 0 6px}.adjust{font-size:12px;color:#7a4918}
+@media(max-width:900px){.grid,#bench{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}main,header>div{padding:0 15px}article,details{padding:14px}.card{padding:12px}.card b{font-size:27px}.card span{font-size:12px}nav{gap:6px}.bar{gap:9px}.bar label,.bar label.wide{min-width:0;flex:1 1 152px}.bar label select,.bar label input{width:100%}nav span{font-size:12px}nav a{white-space:nowrap}.bar label.wide{min-width:148px}#svg{min-height:230px}h2{font-size:19px}.grid{gap:10px}.actions{gap:8px}dialog{padding:14px}}
+@media print{body{background:white}header{background:white;color:var(--ink)}header p,.minihead{color:var(--ink)}nav,button,details,#register{display:none}.grid{grid-template-columns:1.8fr 1fr}article,.card{break-inside:avoid}main{padding:0}}
+</style>
+<header><div>
+<nav><strong class="minihead">FAF 2027 &nbsp; / &nbsp; Hyresvärdar</strong><span>Uttag den 30 december 2026 &nbsp; · &nbsp; <a href="#register">Bolagsregister</a> &nbsp; · &nbsp; <a href="#metod">Metod och källor</a></span></nav>
+<h1>Belåning och lönsamhet hos hyresvärdar</h1>
+<p id="lead"></p>
+</div></header>
+<main>
+<section class="bar" aria-label="Urval för diagram och statistik">
+<label>Period<select id="period"><option value="latest">Senaste bokslut</option><option>2025</option><option>2024</option><option>2023</option><option>2026</option><option value="avg">Treårsmedian</option><option value="mean">Treårsmedel</option></select></label>
+<label class="wide">Belåning på x-axeln<select id="x"></select></label>
+<label class="wide">Lönsamhet på y-axeln<select id="y"></select></label>
+<label>Bransch<select id="branch"><option value="">Alla bolag</option><option value="68">Fastigheter, SNI 68</option><option value="68201">Bostäder, SNI 68201</option></select></label>
+<label>Postort<select id="city"><option value="">Alla orter</option></select></label>
+</section>
+<section class="cards" id="cards"></section>
+<div class="grid">
+<article>
+<div class="actions"><h2 id="charthead">Belåning och marginal</h2><button class="mini" id="range">Visa alla punkter</button></div>
+<div class="legend"><span><i class="dot"></i>Ett bolag</span><span><i class="dot rust"></i>Median per grupp</span><span><i class="line"></i>Median för urvalet</span></div>
+<svg id="svg" xmlns="http://www.w3.org/2000/svg" aria-label="Spridningsdiagram över bolagens belåning och lönsamhet" role="img"></svg>
+<figcaption id="caption"></figcaption>
+</article>
+<article><h2>Jämför skuldnivåer</h2><p id="insight"></p><div class="scroll"><table id="groups"></table></div><p class="muted" id="note"></p>
+<p class="sep muted" id="sensitivity"></p></article>
+</div>
+<article>
+<h2>Medelvärden och medianer</h2><p class="muted" id="scope"></p>
+<div id="bench"></div>
+<p class="muted sep" id="outliers"></p>
+</article>
+<article style="margin:14px 0">
+<h2>Vad händer när man byter mått?</h2>
+<p class="muted" style="margin:5px 0 12px">Jämförelser för hela urvalet, oberoende av filtren. Varje bolag väger lika utom i raden för koncerner.</p>
+<div class="scroll"><table id="comparisons"></table></div>
+<p class="muted sep" id="conclusion"></p>
+</article>
+<article id="register">
+<div class="actions"><h2>Bolagsregister och bokslut</h2><button id="export" class="bright">Hämta tabellen som CSV</button></div>
+<p class="muted">Välj ett namn för att visa alla tillgängliga år, källor och eventuella anmärkningar. Belopp i miljoner kronor.</p>
+<div class="bar">
+<label class="wide">Sök i registret<input id="search" type="search" placeholder="Namn, ort eller organisationsnummer"></label>
+<label>Visa<select id="status"><option>Ingår</option><option value="">Alla granskade</option><option>Högst 1,5 mkr</option><option>Omsättning saknas</option><option>Osäker identitet</option><option>Bank eller försäkring</option></select></label>
+<label>Räkenskapsår<select id="periods"><option value="">Senaste per bolag</option><option value="all">Alla tre åren</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
+<button id="reset">Rensa filter</button></div><p class="muted" id="count"></p>
+<div class="scroll" id="display"><table id="list"></table></div>
+</article>
+<details id="metod"><summary>Urval, beräkningar och källor</summary><div id="method"></div></details>
+<footer class="muted">Källorna länkas i varje bolags kort. Tabellen kan sparas lokalt och öppnas i Excel. Sidan fungerar utan internetanslutning.</footer>
+</main><dialog id="detail"><div class="actions"><h2 id="name"></h2><button id="close">Stäng</button></div><div id="facts"></div></dialog><div id="tip" hidden></div>
+<script>
+'use strict';
+const data=/*DATA*/;
+const $=id=>document.getElementById(id), num=Number.isFinite;
+const safe=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const cols={
+ oms:['Omsättning','m'],ebit:['Rörelseresultat','m'],avskr:['Av- och nedskrivningar','m'],ebitda:['EBITDA','m'],resultat:['Årets resultat','m'],efterfin:['Efter finansnetto','m'],
+ tillg:['Tillgångar','m'],ek:['Eget kapital','m'],lang:['Långfristiga skulder','m'],kort:['Kortfristiga skulder','m'],total:['Summa skulder','m'],ranta:['Räntekostnad','m'],
+ belaning:['Lång skuld / omsättning','x'],marginal:['EBITDA-marginal','%'],oms_skuld:['Omsättning / lång skuld','%'],skuld_ek:['Skulder / eget kapital','x'],lang_ek:['Lång skuld / eget kapital','x'],lang_tillg:['Lång skuld / tillgångar','%'],skuld_tillg:['Skulder / tillgångar','%'],total_oms:['Skulder / omsättning','x'],ranta_skuld:['Ränta / lång skuld','%'],ranta_total:['Ränta / alla skulder','%'],roe:['Avkastning på eget kapital','%'],ebitda_tillg:['EBITDA / tillgångar','%'],ebitmarginal:['Rörelsemarginal','%'],intakter:['Premie- eller rörelseintäkter','m'],ingaende_ek:['Ingående eget kapital','m'],ebitdaExtern:['EBITDA enligt Bolagsfakta','m']
+};
+const nf=[0,1,2,3].map(d=>new Intl.NumberFormat('sv-SE',{minimumFractionDigits:d,maximumFractionDigits:d}));
+const f=(v,d=1)=>num(v)?nf[d].format(v):'–';
+const fmt=(k,v,detail=false)=>!num(v)?'–':cols[k][1]=='%'?f(v*100,detail?2:1)+' %':cols[k][1]=='x'?f(v,2)+'×':f(v/1e6,detail?3:2);
+const avg=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length:null;
+function quant(a,p){if(!a.length)return null;let b=a.slice().sort((x,y)=>x-y),n=(a.length-1)*p,i=Math.floor(n);return b[i]+(b[Math.ceil(n)]-b[i])*(n-i)}
+const med=a=>quant(a,.5);
+function corr(a,b){let x=avg(a),y=avg(b),xx=0,yy=0,xy=0;for(let i=0;i<a.length;i++){xx+=(a[i]-x)**2;yy+=(b[i]-y)**2;xy+=(a[i]-x)*(b[i]-y)}return xx&&yy?xy/Math.sqrt(xx*yy):null}
+function ranks(a){let b=a.slice().sort((x,y)=>x-y);return a.map(v=>(b.indexOf(v)+b.lastIndexOf(v))/2)}
+function opts(id,keys){$(id).innerHTML=keys.map(k=>`<option value="${k}">${cols[k][0]}</option>`).join('')}
+opts('x',['belaning','lang_tillg','skuld_ek','skuld_tillg','total_oms','oms_skuld','lang_ek']);
+opts('y',['marginal','roe','ebitda_tillg','ebitmarginal','ranta_skuld','ranta_total']);
+const firms=data.companies.map((c,id)=>({...c,id})),included=firms.filter(c=>c.status=='Ingår');
+const cities=[...new Set(firms.map(c=>c.ort).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
+for(const city of cities)$('city').add(new Option(city,city));
+function matches(c){return (!$('branch').value||c.sni?.startsWith($('branch').value))&&(!$('city').value||c.ort==$('city').value)}
+function atPeriod(c,p){
+ if(p==='avg'||p==='mean'){if(c.bok.length<3)return null;let r={};for(const k in cols){const a=c.bok.map(b=>b[k]);r[k]=a.every(num)?(p==='mean'?avg(a):med(a)):null}return r}
+ return p==='latest'?c.bok[0]:c.bok.find(b=>b.period.startsWith(p))
+}
+function summary(keys,rows){
+ return '<div class="scroll"><table><thead><tr><th>Mått</th><th>Antal</th><th>Medel</th><th>Median</th></tr></thead><tbody>'+keys.map(k=>{
+ const a=rows.map(b=>b[k]).filter(num);
+ return `<tr><td>${cols[k][0]}</td><td>${a.length}</td><td>${fmt(k,avg(a))}</td><td>${fmt(k,med(a))}</td></tr>`}).join('')+'</tbody></table></div>'
+}
+let full=false;
+const metrics1=['oms','ebitda','ebit','resultat','tillg','ek','lang','kort','total','ranta'];
+const metrics2=['marginal','ebitda_tillg','belaning','oms_skuld','skuld_ek','lang_tillg','skuld_tillg','ranta_skuld','ranta_total','roe'];
+const card=(title,val,sub)=>`<div class="card"><span>${title}</span><b>${val}</b><small>${sub}</small></div>`;
+function update(){
+ const x=$('x').value,y=$('y').value,p=$('period').value;
+ const all=included.filter(matches).map(c=>({c,b:atPeriod(c,p)})).filter(a=>a.b);
+ const rows=all.map(a=>a.b),points=all.filter(a=>num(a.b[x])&&num(a.b[y])).map(({b,c})=>({x:b[x],y:b[y],c,b}));
+ const X=points.map(a=>a.x),Y=points.map(a=>a.y),rho=corr(ranks(X),ranks(Y)),r=corr(X,Y);
+ $('cards').innerHTML=card('Bolag i diagrammet',f(points.length,0),'av '+all.length+' med bokslut i urvalet')+card('Median för x-axeln',fmt(x,med(X)),cols[x][0])+card('Median för y-axeln',fmt(y,med(Y)),cols[y][0])+card('Spearmans ρ',f(rho,3),'Linjärt samband, Pearson r = '+f(r,3));
+ $('charthead').textContent=cols[y][0]+' och belåning';
+ const cuts=x=='belaning'?[0,3,6,9]:[...new Set([.2,.4,.6,.8].map(q=>quant(X,q)).filter(num))];
+ const buckets=[...cuts,Infinity].map((hi,i)=>{
+  const lo=i?cuts[i-1]:-Infinity,A=points.filter(v=>v.x>lo&&v.x<=hi);
+  const label=v=>x==='belaning'?v+'×':fmt(x,v);
+  let name=!i?(hi===Infinity?'Samtliga':hi===0?label(hi):'≤ '+label(hi)):hi===Infinity?'> '+label(lo):label(lo)+'–'+label(hi);
+  return {name,n:A.length,m:avg(A.map(v=>v.y)),y:med(A.map(v=>v.y)),x:med(A.map(v=>v.x))}
+ }).filter(g=>g.n);
+ $('groups').innerHTML='<thead><tr><th>Intervall</th><th>Antal</th><th>Medel</th><th>Median</th></tr></thead><tbody>'+buckets.map(g=>`<tr><td>${g.name}</td><td>${g.n}</td><td>${fmt(y,g.m)}</td><td>${fmt(y,g.y)}</td></tr>`).join('')+'</tbody>';
+ $('insight').textContent=buckets.length<2?'Urvalet är för litet för en gruppjämförelse.':cols[y][0]+' har medianen '+fmt(y,buckets[0].y)+' i den lägsta gruppen och '+fmt(y,buckets.at(-1).y)+' i den högsta.';
+ $('note').textContent='Grupperna utgår från '+cols[x][0].toLowerCase()+'. Ett gränsvärde ingår i det lägre intervallet. Alla observationer räknas med även när diagrammet är inzoomat.';
+ $('sensitivity').textContent='Rangkorrelationen visar om högre värden på x-axeln tenderar att sammanfalla med högre eller lägre värden på y-axeln. Sambandet visar inte orsak och verkan.';
+ $('scope').textContent='Varje bolag väger lika. Belopp i miljoner kronor. Antalet avser alla bolag med värde för respektive mått. '+(['avg','mean'].includes(p)?'Tre värden krävs per mått. Registret nedan visar det senaste bokslutet om inget annat väljs.':'');
+ $('bench').innerHTML=summary(metrics1,rows)+summary(metrics2,rows);
+ const margins=all.filter(a=>num(a.b.marginal)).sort((a,b)=>b.b.marginal-a.b.marginal);
+ const out=margins[0];
+ $('outliers').textContent=margins.length>5&&out.b.marginal>1.5?
+ `Högst EBITDA-marginal har ${out.c.namn} med ${fmt('marginal',out.b.marginal)}. Utan den observationen är medelvärdet ${fmt('marginal',avg(margins.slice(1).map(a=>a.b.marginal)))}. Alla observationer finns kvar i tabellen. `+
+ 'Mycket små skulder eller litet eget kapital kan ge höga kvoter.':
+ 'Mycket små skulder eller litet eget kapital kan ge höga kvoter. Ränta delad med lång skuld är ett jämförelsemått och kan avvika kraftigt från låneräntan.';
+ plot(points,buckets,x,y);
+}
+
+function plot(points,buckets,x,y){
+ const svg=$('svg'),mobile=svg.clientWidth<500,w=mobile?370:760,h=mobile?340:395,L=mobile?61:84,R=w-19,T=40,B=h-55;
+ svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ const xx=points.map(a=>a.x),yy=points.map(a=>a.y),pct=k=>cols[k][1]=='%';
+ const defaultPair=x=='belaning'&&y=='marginal';
+ function limits(a,key,axis){
+  if(defaultPair&&!full)return axis==='x'?[0,30]:[-.5,1.25];
+  const lo=Math.min(0,...a),hi=Math.max(0,...a);
+  if(!a.length||hi===lo)return [0,1];
+  if(full)return [lo,hi];
+  const q1=quant(a,.25),q3=quant(a,.75),width=q3-q1;
+  if(!width)return [lo,hi];
+  return [Math.max(lo,Math.min(0,q1-2*width)),Math.min(hi,q3+2*width)]
+ }
+ const [xl,xh]=limits(xx,x,'x'),[yl,yh]=limits(yy,y,'y');
+ const X=v=>L+(R-L)*(v-xl)/(xh-xl),Y=v=>B-(B-T)*(v-yl)/(yh-yl);
+ const show=p=>p.x>=xl&&p.x<=xh&&p.y>=yl&&p.y<=yh;
+ const tick=(k,v,span)=>f(v*(pct(k)?100:1),span*(pct(k)?100:1)<10?1:0)+(pct(k)?'%':'×');
+ const label=(a,b,t,align='start',size=12)=>`<text x="${a}" y="${b}" font-size="${size}" text-anchor="${align}" fill="#355657">${safe(t)}</text>`;
+ let s=`<g font-family="system-ui,sans-serif"><rect x="${L}" y="${T}" width="${R-L}" height="${B-T}" fill="#f7faf8"/>`;
+ s+=label(3,19,cols[y][0],'start',14)+label((L+R)/2,h-5,cols[x][0],'middle',14);
+ let steps=mobile?(defaultPair&&!full?3:4):6;
+ for(let i=0;i<=steps;i++){
+  const n=xl+(xh-xl)*i/steps;
+  s+=`<path d="M${X(n)} ${T}V${B}" stroke="#dae6e2"/>`+label(X(n),B+20,tick(x,n,xh-xl),'middle',mobile?10:12);
+ }
+ const nsteps=defaultPair&&!full?7:5;
+ for(let i=0;i<=nsteps;i++){
+  const n=yl+(yh-yl)*i/nsteps;
+  s+=`<path d="M${L} ${Y(n)}H${R}" stroke="${Math.abs(n)<1e-10?'#90aaa1':'#dae6e2'}"/>`+label(L-8,Y(n)+4,tick(y,n,yh-yl),'end',mobile?10:12);
+ }
+ if(yy.length&&med(yy)>=yl&&med(yy)<=yh)s+=`<path d="M${L} ${Y(med(yy))}H${R}" stroke="#bf6a30" stroke-width="1.6" stroke-dasharray="6 4"/>`;
+ const visible=points.filter(show);
+ s+=visible.map(a=>`<circle cx="${X(a.x)}" cy="${Y(a.y)}" r="${mobile?3.1:4.15}" fill="#087768" fill-opacity=".54" stroke="#fff" stroke-width=".55" data-id="${a.c.id}"/>`).join('');
+ s+=buckets.filter(show).map(a=>`<rect x="${X(a.x)-5}" y="${Y(a.y)-5}" width="10" height="10" fill="#b14e23" stroke="white" stroke-width="1.4" transform="rotate(45 ${X(a.x)} ${Y(a.y)})" pointer-events="none"/>`).join('');
+ if(!points.length)s+=label((L+R)/2,(T+B)/2,'Inga jämförbara värden','middle',15);
+ svg.innerHTML=s+'</g>';
+ const lookup=new Map(points.map(a=>[a.c.id,a]));
+ svg.onpointermove=e=>{
+   let a=lookup.get(Number(e.target.dataset.id)),tip=$('tip');tip.hidden=!a;
+   if(!a)return;
+   tip.innerHTML=`<strong>${safe(a.c.namn)}</strong><br>${safe(a.c.ort)} · ${a.b.period||($('period').value==='mean'?'Treårsmedel':'Treårsmedian')}<br>${cols[x][0]} &nbsp; ${fmt(x,a.x)}<br>${cols[y][0]} &nbsp; ${fmt(y,a.y)}`;
+   tip.style.left=Math.max(6,Math.min(innerWidth-tip.offsetWidth-8,e.clientX+12))+'px';
+   tip.style.top=Math.max(6,Math.min(innerHeight-tip.offsetHeight-8,e.clientY+12))+'px'
+ };
+ svg.onpointerleave=()=>$('tip').hidden=true;
+ svg.onclick=e=>{if(e.target.dataset.id){$('tip').hidden=true;openFirm(+e.target.dataset.id)}};
+ $('range').textContent=full?'Zooma in':'Visa alla punkter';
+ $('caption').textContent=(points.length-visible.length?`${points.length-visible.length} av ${points.length} punkter ligger utanför utsnittet. `:`${points.length} bolag visas. `)+'Välj en punkt för att se bolagets siffror.';
+}
+function sources(c,b){
+ let refs=[[b.api,'Genomsyn'],[b.tabell,'Starkabolag'],[b.bf,'Bolagsfakta'],[b.ratsit,'Ratsit'],[b.not,'Noter'],[c.register,'Register'],[c.namnkalla,'Namnkontroll']];
+ (b.ny||[]).forEach((u,i)=>refs.push([u,'Komplettering '+(i+1)]));
+ (b.originalrapport||[]).forEach((u,i)=>refs.push([u,'Årsredovisning '+(i+1)]));
+ return refs.filter(([u])=>u&&String(u).startsWith('https://'));
+}
+const link=([url,text])=>`<a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${safe(text)} ↗</a>`;
+function note(b){
+ return [b.typ,b.sida,b.kommentar,b.omsBrutto&&'Rörelsens omsättning används som ersättning för nettoomsättning.',
+ b.rantaOklar&&'Tabellens räntekostnad är noll trots negativt finansnetto. Räntan har utelämnats eftersom den inte kunnat verifieras.',
+ num(b.sumDebt)&&'Summa skulder beräknad från tillgångar minus eget kapital, obeskattade reserver och avsättningar. Fördelningen på kort och lång skuld saknas.',
+ b.rest&&'Lång skuld uppskattad från balansens övriga poster. Kort skuld avrundad till 0,1 mkr.',
+ b.ratsit&&!b.rest&&'Skulder avrundade till 0,1 mkr.',b.balansnoll&&'Balansens övriga poster ger lång skuld noll inom avrundning.',
+ b.fromEBITDA&&'Avskrivningsposten är skillnaden mellan publicerat EBITDA och EBIT.',b.nollpost&&'Källtabellen visar noll för av- och nedskrivningar.',
+ b.skala&&'Eget kapital hämtat från balansens kontrollsumma och tabell efter enhetsavvikelse.',
+ b.justek&&'Eget kapital beräknat från balansräkningen eftersom tabellen visade justerat eget kapital.',
+ b.balansbyte&&'Hela balansräkningen hämtad från tabellen efter kontroll mot balansomslutningen.',
+ b.ebitjust&&'Rörelseresultat valt genom kontroll mot finansnetto.',
+ b.diff&&'Balansposterna avviker med '+f(b.diff/1e6,3)+' mkr. Kontrollera källorna.',
+ b.negRanta&&'Negativ kostnadspost särredovisas inte som ränta.',
+ b.avviker&&'Källorna skiljer sig för '+b.avviker.map(k=>cols[k]?.[0]||k).join(', ')+'.',
+ num(b.ebitdaExtern)&&!num(b.ebitda)&&'Externt EBITDA är inte verifierat mot avskrivningar.',
+ b.manader&&b.manader!==12&&b.manader+' månaders bokslut.'].filter(Boolean).join(' ')
+}
+function openFirm(id){
+ const c=firms[id],rows=c.bok;
+ $('name').textContent=c.namn;
+ const fields=['intakter','oms','ebit','avskr','ebitda','ebitdaExtern','efterfin','resultat','tillg','ek','ingaende_ek','lang','kort','total','ranta',...metrics2,'total_oms','lang_ek','ebitmarginal'].filter(k=>rows.some(b=>num(b[k]))||(!c.finans&&['ebitda','ranta','lang','roe','marginal','belaning'].includes(k)));
+ let view=`<p>${safe([c.org,c.ort,c.form,c.status].filter(Boolean).join(' · '))}</p><p class="muted">Rad ${c.rader.join(', ')} i PDF-listan · ${safe(c.original.join(' / '))}<br>${safe([c.bransch,c.registerstatus,c.avregistrerad,c.koncern?'Koncernmoder '+c.koncern:''].filter(Boolean).join(' · '))}</p>`;
+ if(!c.org)view+='<p>Bolagets namn och ort är inte säkert identifierade.</p>';
+ if(c.anmarkning)view+=`<p class="adjust">${safe(c.anmarkning)}</p>`;
+ if(!rows.length)view+='<p>Jämförbara bokslut saknas.</p>'+sources(c,{}).map(link).join('');
+ else {
+  const three=atPeriod(c,'mean');
+  const columns=three?[...rows,{...three,period:'Snitt 3 år'}]:rows;
+  view+='<div class="scroll"><table><thead><tr><th>Belopp i mkr</th>'+columns.map(b=>`<th>${b.period}</th>`).join('')+'</tr></thead><tbody>';
+  view+=fields.map(k=>`<tr><td>${cols[k][0]}</td>${columns.map(b=>`<td>${fmt(k,b[k],true)}</td>`).join('')}</tr>`).join('')+'</tbody></table></div>';
+  if(three)view+='<p class="muted">Snittet är medelvärdet av tre enskilda årsvärden. Alla tre behövs för att ett snitt ska visas.</p>';
+  for(const b of rows)view+=`<p class="muted"><strong>${b.period}</strong> &nbsp; ${sources(c,b).map(link).join(' ')}<br>${safe(note(b))}</p>`;
+ }
+ $('facts').innerHTML=view;$('detail').showModal();$('detail').scrollTop=0
+}
+const headers={namn:'Bolagsnamn',ort:'Postort',org:'Org.nr',status:'Urval',period:'Bokslut'};
+const order=['namn','ort','period','oms','ebitda','marginal','lang','belaning','ranta','ranta_skuld','oms_skuld','tillg','ek','kort','skuld_ek','resultat','roe','org','status'];
+let sortBy='namn',direction=1,listed=[];
+function showList(){
+ const q=$('search').value.toLocaleLowerCase('sv-SE').replaceAll('-','').trim(),p=$('periods').value,status=$('status').value;
+ listed=[];
+ for(const c of firms){
+  if(status&&status!==c.status||!matches(c)||![c.namn,c.ort,c.org,...c.original].join(' ').toLocaleLowerCase('sv-SE').replaceAll('-','').includes(q))continue;
+  const reports=p==='all'?c.bok.slice():p?c.bok.filter(b=>b.period.startsWith(p)):c.bok.slice(0,1);
+  if(!reports.length&&(p===''||p==='all'))reports.push({});
+  reports.forEach(b=>listed.push({...b,c,namn:c.namn,org:c.org,status:c.status,ort:c.ort}));
+ }
+ listed.sort((a,b)=>{
+  const v=a[sortBy],w=b[sortBy];if(v==null||w==null)return (v==null)-(w==null);
+  return direction*(typeof v=='string'?v.localeCompare(w,'sv'):v-w)
+ });
+ $('count').textContent=`${new Set(listed.map(r=>r.c.id)).size} bolag eller kandidater · ${listed.length} rader. Bransch och ort följer diagrammet. Klicka på en rubrik för att sortera.`;
+ const head=order.map(k=>`<th><button data-sort="${k}">${headers[k]||cols[k][0]}${k===sortBy?(direction===1?' ↑':' ↓'):''}</button></th>`).join('');
+ const body=listed.map(r=>`<tr data-row="${r.c.id}"><td><button>${safe(r.namn)}</button></td>${order.slice(1).map(k=>`<td>${headers[k]?safe(r[k]||'–'):fmt(k,r[k])}</td>`).join('')}</tr>`).join('');
+ $('list').innerHTML='<thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody>';
+ $('display').scrollTop=0
+}
+$('list').onclick=e=>{
+ const k=e.target.dataset.sort;if(k){direction=k===sortBy?-direction:(cols[k]?-1:1);sortBy=k;showList();return}
+ const row=e.target.closest('tr[data-row]');if(row)openFirm(+row.dataset.row)
+};
+$('export').onclick=()=>{
+ const fields=Object.keys(cols);
+ const head=['Bolagsnamn','Org.nr','Postort','Status','PDF-rad','Bokslut','Månader','SNI','Namn i listan','Bolagsform','Registerstatus','Koncernmoder (org.nr)','Bransch',...fields.map(k=>cols[k][0]+(cols[k][1]=='m'?' (kr)':cols[k][1]=='%'?' (%)':' (ggr)')),'Anmärkningar','Källor'];
+ const csv=[head,...listed.map(r=>[r.namn,r.org,r.ort,r.status,r.c.rader.join(', '),r.period,r.manader,r.c.sni,r.c.original.join(' / '),r.c.form,r.c.registerstatus,r.c.koncern,r.c.bransch,...fields.map(k=>!num(r[k])?'':+(r[k]*(cols[k][1]=='%'?100:1)).toFixed(7)),[r.c.anmarkning,note(r)].filter(Boolean).join(' '),sources(r.c,r).map(a=>a[0]).join(' ')])];
+ const str=csv.map(row=>row.map(v=>'"'+(num(v)?String(v).replace('.',','):String(v??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""'))+'"').join(';')).join('\r\n');
+ const a=document.createElement('a');a.download='hyresvardar-faf-2027.csv';a.href=URL.createObjectURL(new Blob(['\ufeff',str],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+};
+const stat=data.stats,base=stat.samband.senaste;
+const pairs=[
+ ['Lång skuld / omsättning','EBITDA-marginal',base],
+ ['Skulder / eget kapital','EBITDA-marginal',stat.alternativ.skuld_ek],
+ ['Lång skuld / tillgångar','EBITDA-marginal',stat.alternativ.lang_tillg],
+ ['Lång skuld / omsättning','Avkastning på eget kapital',stat.roe],
+ ['Samma bolag, lång skuld / omsättning','EBITDA-marginal',stat.marginal_samma_bolag],
+ ['Samma bolag, lång skuld / omsättning','Avkastning på eget kapital',stat.roe_samma_bolag],
+ ['Lång skuld / tillgångar','Avkastning på eget kapital',stat.roe_lang_tillg],
+ ['Lång skuld / omsättning','EBITDA / tillgångar',stat.ebitda_tillg],
+ ['Lång skuld / tillgångar','EBITDA / tillgångar',stat.bada_genom_tillgangar],
+ ['Lång skuld / omsättning, treårsmedian','EBITDA-marginal, treårsmedian',stat.samband.bolagsmedianer_tre_ar],
+ ['Lång skuld / omsättning, koncernmedian','EBITDA-marginal, koncernmedian',stat.samband.koncernmedianer],
+ ['Förändring i lång skuld / omsättning','Förändring i EBITDA-marginal',stat.forandring_forsta_sista],
+ ['Förändring i lång skuld / tillgångar','Förändring i EBITDA-marginal',stat.forandring_lang_tillg]
+];
+$('comparisons').innerHTML='<thead><tr><th>Belåning</th><th>Lönsamhet</th><th>Antal</th><th>Spearmans ρ</th><th>Pearson r</th></tr></thead><tbody>'+pairs.map(([x,y,d])=>`<tr><td>${x}</td><td>${y}</td><td>${d.n}</td><td>${f(d.spearman,3)}</td><td>${f(d.pearson,3)}</td></tr>`).join('')+'</tbody>';
+$('conclusion').textContent='Bolag med mer långfristig skuld i förhållande till omsättningen har överlag något högre EBITDA-marginal och något lägre avkastning på eget kapital. När EBITDA mäts mot tillgångarna i stället för omsättningen byter sambandet tecken. Förändringen mellan första och sista året visar också hur måttet påverkar slutsatsen. Förändrad marginal har ett svagt negativt samband med förändrad skuld per omsättningskrona. Mätt som skuld per tillgångskrona är sambandet nära noll. Sambanden visar inte vad en ökad upplåning skulle göra med ett enskilt bolags lönsamhet.';
+$('lead').textContent=`${included.length} bolag omsatte över 1,5 miljoner kronor i sitt senaste tillgängliga bokslut. För ${base.n} av dem går det att jämföra EBITDA-marginal med långfristig skuld i förhållande till omsättning. Sambandet med marginalen är svagt positivt. För avkastning på eget kapital är sambandet svagt negativt.`;
+$('method').innerHTML=`<p>Underlaget är <a href="https://www.hyresgastforeningen.se/globalassets/hyresvardar-faf-2027.pdf">Hyresgästföreningens lista</a>. Av ${data.screen.length} rader prövades ${data.screen.filter(a=>a.grupp==='Prövad').length} närmare. Bostadsrättsföreningar, privatpersoner, andra föreningar och stiftelser ingår inte. Namnvarianter med samma organisationsnummer räknas en gång. Ortsnamnet är bolagets registrerade postort.</p>
+<p>${Object.entries(stat.urval).map(([k,n])=>safe(k)+' ('+n+')').join(' · ')}. Banker och försäkringsbolag har egna intäktsmått i registret. Osäkra kandidater är sökbara men påverkar inte statistiken.</p>
+<p>Urvalet följer den juridiska personens senaste identifierade omsättning, i första hand nettoomsättning, strikt över 1,5 mkr. Upp till tre räkenskapsår per bolag visas. Avregistrerade bolag finns med om boksluten uppfyller kraven. Se registerstatus på bolagskortet. Året avser bokslutets slutmånad. Äldre år avser samma urval och inkluderar även år under gränsen. Poster med okända värden eller icke-positiva nämnare utelämnas från respektive kvot.</p>
+<p>EBITDA beräknas som rörelseresultat plus redovisade av- och nedskrivningar. EBITDA-marginal är EBITDA delat med omsättning. Försäljningsvinster, nedskrivningar och koncerninterna poster kan påverka resultatet. ROE är årets resultat delat med genomsnittligt redovisat eget kapital när båda balansdagarna har positivt eget kapital. Beloppen är nominella och inte omräknade till tolv månader.</p>
+<p>Lång skuld är alla långfristiga skulder på balansdagen. Skuldsättningsgraden är summan av korta och långa skulder delad med eget kapital. Tillgångarna avser bokfört värde. Ränta avser räntekostnader och liknande poster där sådana redovisats. Ränta delad med lång skuld är ingen avtalad räntesats. Ränta kan avse både korta och långa lån.</p>
+<p>Genomsyn återger digitala årsredovisningar. Starkabolag, Bolagsfakta, Ratsit, Hitta, Merinfo, Allabolag och bolagens egna årsredovisningar kompletterar. Vissa kompletteringar kommer från sökutdrag. Saknas en avskrivningspost och externt EBITDA är lika med EBIT lämnas den beräknade marginalen tom. Källorna kan klassificera kostnader och skulder olika. Avvikelser och uppskattningar markeras i respektive bolags kort. Ett streck betyder att måttet saknas eller inte kan beräknas.</p>
+<p>I standarddiagrammet är Spearmans ρ ${f(base.spearman,3)}. Med ett medianpar per känd koncern respektive fristående bolag blir ρ ${f(stat.samband.koncernmedianer.spearman,3)}. När varje bolag i stället representeras av medianen av sina tre år blir ρ ${f(stat.samband.bolagsmedianer_tre_ar.spearman,3)}. Uppgifter om koncerntillhörighet saknas för vissa bolag.</p>`;
+for(const k of ['period','x','y','branch','city'])$(k).onchange=()=>{
+ full=false;update();if(k==='period')$('periods').value=['latest','avg','mean'].includes($('period').value)?'':$('period').value;
+ if(['branch','city','period'].includes(k))showList()
+};
+$('reset').onclick=()=>{for(const k of ['search','periods','branch','city'])$(k).value='';$('status').value='Ingår';$('x').value='belaning';$('y').value='marginal';full=false;$('period').value='latest';sortBy='namn';direction=1;update();showList()};
+$('search').oninput=showList;$('status').onchange=showList;$('periods').onchange=showList;
+$('range').onclick=()=>{full=!full;update()};$('close').onclick=()=>$('detail').close();
+window.addEventListener('resize',update);update();showList();
+</script></html>
