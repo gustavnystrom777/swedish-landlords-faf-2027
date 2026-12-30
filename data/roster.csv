@@ -1,0 +1,1378 @@
+row,page,category,id
+1,1,"Association, foundation or religious body",
+2,1,Reviewed,2
+3,1,Reviewed,3
+4,1,Reviewed,4
+5,1,Reviewed,5
+6,1,Reviewed,6
+7,1,Reviewed,7
+8,1,Reviewed,8
+9,1,Reviewed,9
+10,1,Reviewed,10
+11,1,Reviewed,11
+12,1,Joint ownership,
+13,1,Joint ownership,
+14,1,"Association, foundation or religious body",
+15,1,"Association, foundation or religious body",
+16,1,Individual,
+17,1,"Association, foundation or religious body",
+18,1,Reviewed,18
+19,1,Reviewed,19
+20,1,Joint ownership,
+21,1,Reviewed,21
+22,1,Reviewed,22
+23,1,Reviewed,23
+24,1,Reviewed,24
+25,1,"Association, foundation or religious body",
+26,1,Reviewed,26
+27,1,Reviewed,27
+28,1,Reviewed,28
+29,2,Joint ownership,
+30,2,Reviewed,30
+31,2,Reviewed,31
+32,2,Reviewed,32
+33,2,Individual,
+34,2,Individual,
+35,2,Individual,
+36,2,Individual,
+37,2,Reviewed,37
+38,2,Reviewed,38
+39,2,Reviewed,39
+40,2,Reviewed,40
+41,2,Reviewed,41
+42,2,Reviewed,42
+43,2,Reviewed,43
+44,2,Individual,
+45,2,Reviewed,45
+46,2,Reviewed,46
+47,2,Reviewed,47
+48,2,"Association, foundation or religious body",
+49,2,Individual,
+50,2,Reviewed,50
+51,2,Reviewed,51
+52,2,Reviewed,52
+53,2,Reviewed,53
+54,2,Reviewed,54
+55,2,Reviewed,55
+56,2,Individual,
+57,2,Reviewed,57
+58,2,Reviewed,58
+59,2,Reviewed,59
+60,3,Reviewed,60
+61,3,Individual,
+62,3,Reviewed,62
+63,3,Individual,
+64,3,Joint ownership,
+65,3,Individual,
+66,3,Joint ownership,
+67,3,Reviewed,67
+68,3,Joint ownership,
+69,3,Individual,
+70,3,Reviewed,70
+71,3,Individual,
+72,3,Individual,
+73,3,Reviewed,73
+74,3,Reviewed,74
+75,3,Reviewed,75
+76,3,Reviewed,76
+77,3,Reviewed,77
+78,3,Joint ownership,
+79,3,Reviewed,79
+80,3,Joint ownership,
+81,3,Individual,
+82,3,Housing cooperative,
+83,3,Reviewed,83
+84,3,Reviewed,84
+85,3,Individual,
+86,3,Reviewed,86
+87,3,Individual,
+88,3,Individual,
+89,3,Reviewed,89
+90,3,Individual,
+91,4,Individual,
+92,4,Joint ownership,
+93,4,Individual,
+94,4,Individual,
+95,4,Reviewed,95
+96,4,Reviewed,96
+97,4,Reviewed,97
+98,4,Reviewed,98
+99,4,Reviewed,99
+100,4,Reviewed,100
+101,4,Reviewed,101
+102,4,Individual,
+103,4,Individual,
+104,4,Individual,
+105,4,Joint ownership,
+106,4,Individual,
+107,4,Individual,
+108,4,Reviewed,108
+109,4,Reviewed,109
+110,4,Reviewed,110
+111,4,Reviewed,111
+112,4,Reviewed,112
+113,4,Reviewed,113
+114,4,Reviewed,114
+115,4,Reviewed,115
+116,4,Reviewed,116
+117,4,Reviewed,117
+118,4,Housing cooperative,
+119,4,Housing cooperative,
+120,4,Housing cooperative,
+121,4,Housing cooperative,
+122,5,Housing cooperative,
+123,5,Housing cooperative,
+124,5,Housing cooperative,
+125,5,Housing cooperative,
+126,5,Reviewed,126
+127,5,Reviewed,127
+128,5,Individual,
+129,5,Reviewed,129
+130,5,Housing cooperative,
+131,5,Housing cooperative,
+132,5,Housing cooperative,
+133,5,Housing cooperative,
+134,5,Housing cooperative,
+135,5,Housing cooperative,
+136,5,Housing cooperative,
+137,5,Housing cooperative,
+138,5,Housing cooperative,
+139,5,Housing cooperative,
+140,5,Housing cooperative,
+141,5,Housing cooperative,
+142,5,Housing cooperative,
+143,5,Housing cooperative,
+144,5,Housing cooperative,
+145,5,Housing cooperative,
+146,5,Housing cooperative,
+147,5,Housing cooperative,
+148,5,Housing cooperative,
+149,5,Housing cooperative,
+150,5,Housing cooperative,
+151,5,Housing cooperative,
+152,5,Housing cooperative,
+153,6,Housing cooperative,
+154,6,Housing cooperative,
+155,6,Housing cooperative,
+156,6,Housing cooperative,
+157,6,Housing cooperative,
+158,6,Housing cooperative,
+159,6,Housing cooperative,
+160,6,Housing cooperative,
+161,6,Housing cooperative,
+162,6,Housing cooperative,
+163,6,Housing cooperative,
+164,6,Housing cooperative,
+165,6,Housing cooperative,
+166,6,Housing cooperative,
+167,6,Housing cooperative,
+168,6,Housing cooperative,
+169,6,Housing cooperative,
+170,6,Housing cooperative,
+171,6,Housing cooperative,
+172,6,Housing cooperative,
+173,6,Housing cooperative,
+174,6,Housing cooperative,
+175,6,Housing cooperative,
+176,6,Housing cooperative,
+177,6,Housing cooperative,
+178,6,Housing cooperative,
+179,6,Housing cooperative,
+180,6,Housing cooperative,
+181,6,Housing cooperative,
+182,6,Housing cooperative,
+183,6,Housing cooperative,
+184,7,Housing cooperative,
+185,7,Housing cooperative,
+186,7,Housing cooperative,
+187,7,Housing cooperative,
+188,7,Housing cooperative,
+189,7,Housing cooperative,
+190,7,Housing cooperative,
+191,7,Housing cooperative,
+192,7,Housing cooperative,
+193,7,Housing cooperative,
+194,7,Housing cooperative,
+195,7,Housing cooperative,
+196,7,Housing cooperative,
+197,7,Housing cooperative,
+198,7,Housing cooperative,
+199,7,Housing cooperative,
+200,7,Housing cooperative,
+201,7,Housing cooperative,
+202,7,Housing cooperative,
+203,7,Housing cooperative,
+204,7,Housing cooperative,
+205,7,Housing cooperative,
+206,7,Housing cooperative,
+207,7,Housing cooperative,
+208,7,Housing cooperative,
+209,7,Housing cooperative,
+210,7,Housing cooperative,
+211,7,Housing cooperative,
+212,7,Housing cooperative,
+213,7,Housing cooperative,
+214,7,Housing cooperative,
+215,8,Housing cooperative,
+216,8,Housing cooperative,
+217,8,Housing cooperative,
+218,8,Housing cooperative,
+219,8,Housing cooperative,
+220,8,Housing cooperative,
+221,8,Housing cooperative,
+222,8,Housing cooperative,
+223,8,Housing cooperative,
+224,8,Housing cooperative,
+225,8,Housing cooperative,
+226,8,Housing cooperative,
+227,8,Housing cooperative,
+228,8,Housing cooperative,
+229,8,Housing cooperative,
+230,8,Housing cooperative,
+231,8,Housing cooperative,
+232,8,Housing cooperative,
+233,8,Housing cooperative,
+234,8,Housing cooperative,
+235,8,Housing cooperative,
+236,8,Housing cooperative,
+237,8,Housing cooperative,
+238,8,Housing cooperative,
+239,8,Housing cooperative,
+240,8,Housing cooperative,
+241,8,Housing cooperative,
+242,8,Housing cooperative,
+243,8,Housing cooperative,
+244,8,Housing cooperative,
+245,8,Housing cooperative,
+246,9,Housing cooperative,
+247,9,Housing cooperative,
+248,9,Housing cooperative,
+249,9,Housing cooperative,
+250,9,Housing cooperative,
+251,9,Housing cooperative,
+252,9,Housing cooperative,
+253,9,Housing cooperative,
+254,9,Housing cooperative,
+255,9,Housing cooperative,
+256,9,Housing cooperative,
+257,9,Housing cooperative,
+258,9,Housing cooperative,
+259,9,Housing cooperative,
+260,9,Housing cooperative,
+261,9,Housing cooperative,
+262,9,Housing cooperative,
+263,9,Housing cooperative,
+264,9,Housing cooperative,
+265,9,Housing cooperative,
+266,9,Housing cooperative,
+267,9,Housing cooperative,
+268,9,Housing cooperative,
+269,9,Housing cooperative,
+270,9,Housing cooperative,
+271,9,Housing cooperative,
+272,9,Housing cooperative,
+273,9,Housing cooperative,
+274,9,Housing cooperative,
+275,9,Housing cooperative,
+276,9,Housing cooperative,
+277,10,Housing cooperative,
+278,10,Housing cooperative,
+279,10,Housing cooperative,
+280,10,Housing cooperative,
+281,10,Housing cooperative,
+282,10,Housing cooperative,
+283,10,Housing cooperative,
+284,10,Housing cooperative,
+285,10,Housing cooperative,
+286,10,Housing cooperative,
+287,10,Housing cooperative,
+288,10,Housing cooperative,
+289,10,Housing cooperative,
+290,10,Housing cooperative,
+291,10,Housing cooperative,
+292,10,Housing cooperative,
+293,10,Housing cooperative,
+294,10,Housing cooperative,
+295,10,Housing cooperative,
+296,10,Housing cooperative,
+297,10,Housing cooperative,
+298,10,Housing cooperative,
+299,10,Housing cooperative,
+300,10,Housing cooperative,
+301,10,Housing cooperative,
+302,10,Housing cooperative,
+303,10,Housing cooperative,
+304,10,Housing cooperative,
+305,10,Housing cooperative,
+306,10,Housing cooperative,
+307,10,Housing cooperative,
+308,11,Housing cooperative,
+309,11,Housing cooperative,
+310,11,Housing cooperative,
+311,11,Housing cooperative,
+312,11,Housing cooperative,
+313,11,Housing cooperative,
+314,11,Housing cooperative,
+315,11,Housing cooperative,
+316,11,Housing cooperative,
+317,11,Housing cooperative,
+318,11,Housing cooperative,
+319,11,Housing cooperative,
+320,11,Housing cooperative,
+321,11,Housing cooperative,
+322,11,Housing cooperative,
+323,11,Housing cooperative,
+324,11,Housing cooperative,
+325,11,Housing cooperative,
+326,11,Housing cooperative,
+327,11,Housing cooperative,
+328,11,Housing cooperative,
+329,11,Housing cooperative,
+330,11,Housing cooperative,
+331,11,Housing cooperative,
+332,11,Housing cooperative,
+333,11,Housing cooperative,
+334,11,Housing cooperative,
+335,11,Housing cooperative,
+336,11,Housing cooperative,
+337,11,Housing cooperative,
+338,11,Housing cooperative,
+339,12,Housing cooperative,
+340,12,Housing cooperative,
+341,12,Housing cooperative,
+342,12,Housing cooperative,
+343,12,Housing cooperative,
+344,12,Housing cooperative,
+345,12,Housing cooperative,
+346,12,Housing cooperative,
+347,12,Housing cooperative,
+348,12,Housing cooperative,
+349,12,Housing cooperative,
+350,12,Housing cooperative,
+351,12,Housing cooperative,
+352,12,Housing cooperative,
+353,12,Housing cooperative,
+354,12,Housing cooperative,
+355,12,Housing cooperative,
+356,12,Housing cooperative,
+357,12,Housing cooperative,
+358,12,Housing cooperative,
+359,12,Housing cooperative,
+360,12,Housing cooperative,
+361,12,Housing cooperative,
+362,12,Housing cooperative,
+363,12,Housing cooperative,
+364,12,Housing cooperative,
+365,12,Housing cooperative,
+366,12,Housing cooperative,
+367,12,Housing cooperative,
+368,12,Housing cooperative,
+369,12,Housing cooperative,
+370,13,Housing cooperative,
+371,13,Housing cooperative,
+372,13,Housing cooperative,
+373,13,Housing cooperative,
+374,13,Housing cooperative,
+375,13,Housing cooperative,
+376,13,Housing cooperative,
+377,13,Housing cooperative,
+378,13,Housing cooperative,
+379,13,Housing cooperative,
+380,13,Housing cooperative,
+381,13,Housing cooperative,
+382,13,Housing cooperative,
+383,13,Housing cooperative,
+384,13,Housing cooperative,
+385,13,Housing cooperative,
+386,13,Housing cooperative,
+387,13,Housing cooperative,
+388,13,Housing cooperative,
+389,13,Housing cooperative,
+390,13,Housing cooperative,
+391,13,Housing cooperative,
+392,13,Housing cooperative,
+393,13,Housing cooperative,
+394,13,Housing cooperative,
+395,13,Housing cooperative,
+396,13,Housing cooperative,
+397,13,Housing cooperative,
+398,13,Housing cooperative,
+399,13,Housing cooperative,
+400,13,Housing cooperative,
+401,14,Housing cooperative,
+402,14,Housing cooperative,
+403,14,Individual,
+404,14,Reviewed,404
+405,14,Reviewed,405
+406,14,Reviewed,406
+407,14,Reviewed,407
+408,14,Reviewed,408
+409,14,Reviewed,409
+410,14,Reviewed,410
+411,14,Reviewed,411
+412,14,Reviewed,412
+413,14,Reviewed,413
+414,14,Reviewed,414
+415,14,Reviewed,415
+416,14,Reviewed,416
+417,14,Reviewed,417
+418,14,"Association, foundation or religious body",
+419,14,Reviewed,419
+420,14,Reviewed,420
+421,14,Reviewed,421
+422,14,Reviewed,422
+423,14,Reviewed,423
+424,14,Joint ownership,
+425,14,Reviewed,425
+426,14,Reviewed,426
+427,14,Reviewed,427
+428,14,Joint ownership,
+429,14,Reviewed,429
+430,14,Joint ownership,
+431,14,Reviewed,431
+432,15,Joint ownership,
+433,15,Individual,
+434,15,Individual,
+435,15,Individual,
+436,15,Reviewed,436
+437,15,Reviewed,437
+438,15,Reviewed,438
+439,15,Reviewed,439
+440,15,Reviewed,440
+441,15,Reviewed,441
+442,15,Reviewed,442
+443,15,Individual,
+444,15,Reviewed,444
+445,15,Joint ownership,
+446,15,Individual,
+447,15,Reviewed,447
+448,15,Joint ownership,
+449,15,Individual,
+450,15,Individual,
+451,15,Reviewed,451
+452,15,Reviewed,451
+453,15,Reviewed,453
+454,15,Reviewed,454
+455,15,Individual,
+456,15,Reviewed,456
+457,15,"Association, foundation or religious body",
+458,15,Reviewed,458
+459,15,Housing cooperative,
+460,15,Reviewed,460
+461,15,Reviewed,461
+462,15,Reviewed,462
+463,16,Reviewed,463
+464,16,Reviewed,464
+465,16,Reviewed,465
+466,16,Joint ownership,
+467,16,Joint ownership,
+468,16,Reviewed,468
+469,16,Joint ownership,
+470,16,Individual,
+471,16,Reviewed,471
+472,16,Reviewed,472
+473,16,Individual,
+474,16,Joint ownership,
+475,16,"Association, foundation or religious body",
+476,16,Individual,
+477,16,Individual,
+478,16,Individual,
+479,16,Individual,
+480,16,Individual,
+481,16,Reviewed,481
+482,16,Reviewed,482
+483,16,Reviewed,483
+484,16,Reviewed,484
+485,16,Reviewed,485
+486,16,Individual,
+487,16,Reviewed,487
+488,16,Reviewed,488
+489,16,Reviewed,489
+490,16,"Association, foundation or religious body",
+491,16,Reviewed,491
+492,16,Reviewed,492
+493,16,Reviewed,493
+494,17,Reviewed,494
+495,17,Reviewed,495
+496,17,Reviewed,496
+497,17,Reviewed,497
+498,17,Reviewed,498
+499,17,Reviewed,499
+500,17,Reviewed,500
+501,17,Reviewed,501
+502,17,Reviewed,502
+503,17,Reviewed,503
+504,17,Reviewed,504
+505,17,Reviewed,505
+506,17,Reviewed,506
+507,17,Reviewed,507
+508,17,Reviewed,508
+509,17,Reviewed,509
+510,17,Reviewed,510
+511,17,Reviewed,511
+512,17,Reviewed,512
+513,17,Reviewed,513
+514,17,Reviewed,514
+515,17,Reviewed,515
+516,17,Reviewed,516
+517,17,Reviewed,517
+518,17,Reviewed,518
+519,17,Reviewed,519
+520,17,Reviewed,520
+521,17,Reviewed,521
+522,17,Reviewed,522
+523,17,Reviewed,523
+524,17,Reviewed,524
+525,18,Reviewed,525
+526,18,Reviewed,526
+527,18,Reviewed,527
+528,18,Reviewed,528
+529,18,Reviewed,529
+530,18,Reviewed,530
+531,18,Reviewed,531
+532,18,Reviewed,532
+533,18,Reviewed,533
+534,18,Reviewed,534
+535,18,Reviewed,535
+536,18,Reviewed,536
+537,18,Reviewed,537
+538,18,Reviewed,538
+539,18,Reviewed,539
+540,18,Reviewed,540
+541,18,Reviewed,541
+542,18,Reviewed,542
+543,18,Reviewed,543
+544,18,Reviewed,544
+545,18,Reviewed,545
+546,18,Reviewed,546
+547,18,Reviewed,547
+548,18,Reviewed,548
+549,18,Reviewed,549
+550,18,Reviewed,550
+551,18,Reviewed,550
+552,18,Reviewed,552
+553,18,Reviewed,553
+554,18,Reviewed,554
+555,18,Reviewed,555
+556,19,Reviewed,556
+557,19,Reviewed,557
+558,19,Reviewed,558
+559,19,Reviewed,559
+560,19,Reviewed,560
+561,19,Reviewed,561
+562,19,Reviewed,562
+563,19,Reviewed,563
+564,19,Reviewed,564
+565,19,Reviewed,565
+566,19,Reviewed,566
+567,19,Reviewed,567
+568,19,Reviewed,568
+569,19,Reviewed,569
+570,19,Reviewed,570
+571,19,Reviewed,571
+572,19,Reviewed,572
+573,19,Reviewed,573
+574,19,Reviewed,574
+575,19,Reviewed,575
+576,19,Reviewed,576
+577,19,Reviewed,577
+578,19,Reviewed,578
+579,19,Reviewed,579
+580,19,Reviewed,580
+581,19,Reviewed,581
+582,19,Reviewed,582
+583,19,Reviewed,583
+584,19,Reviewed,584
+585,19,Reviewed,585
+586,19,Reviewed,586
+587,20,Reviewed,587
+588,20,Reviewed,588
+589,20,Reviewed,589
+590,20,Reviewed,590
+591,20,Reviewed,591
+592,20,Reviewed,592
+593,20,Reviewed,593
+594,20,Reviewed,594
+595,20,Reviewed,595
+596,20,Reviewed,594
+597,20,Reviewed,594
+598,20,Reviewed,598
+599,20,Reviewed,599
+600,20,Reviewed,600
+601,20,Reviewed,601
+602,20,Reviewed,602
+603,20,Reviewed,603
+604,20,Reviewed,604
+605,20,Reviewed,605
+606,20,Reviewed,606
+607,20,Reviewed,607
+608,20,Reviewed,608
+609,20,Reviewed,609
+610,20,Reviewed,610
+611,20,Reviewed,611
+612,20,Reviewed,574
+613,20,Reviewed,613
+614,20,Reviewed,614
+615,20,Reviewed,615
+616,20,Reviewed,616
+617,20,Reviewed,617
+618,21,Reviewed,618
+619,21,Reviewed,619
+620,21,Reviewed,620
+621,21,Reviewed,621
+622,21,Reviewed,622
+623,21,Reviewed,623
+624,21,Reviewed,624
+625,21,Reviewed,625
+626,21,Reviewed,626
+627,21,Reviewed,627
+628,21,"Association, foundation or religious body",
+629,21,Reviewed,629
+630,21,Reviewed,630
+631,21,Reviewed,631
+632,21,Reviewed,632
+633,21,Joint ownership,
+634,21,Reviewed,634
+635,21,"Association, foundation or religious body",
+636,21,Reviewed,636
+637,21,Reviewed,637
+638,21,Reviewed,638
+639,21,Reviewed,639
+640,21,Reviewed,640
+641,21,"Association, foundation or religious body",
+642,21,Reviewed,642
+643,21,Individual,
+644,21,Individual,
+645,21,Individual,
+646,21,Joint ownership,
+647,21,Reviewed,647
+648,21,Joint ownership,
+649,22,Reviewed,649
+650,22,Reviewed,650
+651,22,"Association, foundation or religious body",
+652,22,Reviewed,652
+653,22,Joint ownership,
+654,22,Individual,
+655,22,Individual,
+656,22,Joint ownership,
+657,22,Reviewed,657
+658,22,Individual,
+659,22,Reviewed,659
+660,22,Reviewed,660
+661,22,"Association, foundation or religious body",
+662,22,Reviewed,662
+663,22,Reviewed,663
+664,22,Reviewed,664
+665,22,"Association, foundation or religious body",
+666,22,Reviewed,666
+667,22,Individual,
+668,22,Reviewed,668
+669,22,Reviewed,669
+670,22,Reviewed,670
+671,22,Reviewed,671
+672,22,Reviewed,672
+673,22,Reviewed,673
+674,22,Reviewed,674
+675,22,Reviewed,675
+676,22,Reviewed,676
+677,22,Reviewed,677
+678,22,Reviewed,678
+679,22,Reviewed,679
+680,23,Reviewed,680
+681,23,Individual,
+682,23,Reviewed,682
+683,23,Joint ownership,
+684,23,Individual,
+685,23,Reviewed,685
+686,23,Joint ownership,
+687,23,Individual,
+688,23,Reviewed,688
+689,23,Reviewed,689
+690,23,Reviewed,690
+691,23,Reviewed,691
+692,23,Reviewed,692
+693,23,Reviewed,693
+694,23,Reviewed,694
+695,23,Reviewed,695
+696,23,Reviewed,696
+697,23,Reviewed,697
+698,23,Individual,
+699,23,Reviewed,699
+700,23,Individual,
+701,23,Joint ownership,
+702,23,Reviewed,702
+703,23,Individual,
+704,23,Individual,
+705,23,Individual,
+706,23,"Association, foundation or religious body",
+707,23,Reviewed,707
+708,23,Individual,
+709,23,Reviewed,709
+710,23,Reviewed,710
+711,24,Reviewed,711
+712,24,Reviewed,712
+713,24,Joint ownership,
+714,24,Reviewed,714
+715,24,Individual,
+716,24,Individual,
+717,24,Individual,
+718,24,Individual,
+719,24,Individual,
+720,24,Individual,
+721,24,Reviewed,721
+722,24,"Association, foundation or religious body",
+723,24,Reviewed,723
+724,24,Reviewed,724
+725,24,Individual,
+726,24,Individual,
+727,24,Individual,
+728,24,Joint ownership,
+729,24,Reviewed,729
+730,24,Reviewed,730
+731,24,Reviewed,731
+732,24,Reviewed,732
+733,24,Reviewed,733
+734,24,Reviewed,734
+735,24,Reviewed,735
+736,24,Reviewed,736
+737,24,Reviewed,737
+738,24,Reviewed,738
+739,24,Reviewed,739
+740,24,Reviewed,740
+741,24,Reviewed,741
+742,25,Individual,
+743,25,Joint ownership,
+744,25,Reviewed,744
+745,25,Individual,
+746,25,"Association, foundation or religious body",
+747,25,Individual,
+748,25,Individual,
+749,25,Reviewed,749
+750,25,Reviewed,750
+751,25,Reviewed,751
+752,25,Reviewed,752
+753,25,Reviewed,753
+754,25,Reviewed,754
+755,25,Reviewed,755
+756,25,Reviewed,756
+757,25,Reviewed,757
+758,25,Reviewed,758
+759,25,Reviewed,759
+760,25,Reviewed,760
+761,25,Reviewed,761
+762,25,Reviewed,762
+763,25,Reviewed,763
+764,25,Reviewed,764
+765,25,Reviewed,765
+766,25,Reviewed,766
+767,25,Reviewed,767
+768,25,Reviewed,768
+769,25,Reviewed,769
+770,25,Reviewed,770
+771,25,Reviewed,771
+772,25,Reviewed,772
+773,26,Reviewed,773
+774,26,Reviewed,774
+775,26,Reviewed,775
+776,26,Reviewed,776
+777,26,Reviewed,777
+778,26,Individual,
+779,26,Individual,
+780,26,Joint ownership,
+781,26,Joint ownership,
+782,26,Reviewed,782
+783,26,Reviewed,783
+784,26,Reviewed,784
+785,26,Reviewed,785
+786,26,Reviewed,786
+787,26,Reviewed,787
+788,26,Reviewed,788
+789,26,Reviewed,789
+790,26,Reviewed,790
+791,26,Reviewed,791
+792,26,Reviewed,792
+793,26,Reviewed,793
+794,26,Reviewed,794
+795,26,Reviewed,795
+796,26,Reviewed,796
+797,26,Reviewed,797
+798,26,Reviewed,798
+799,26,Reviewed,799
+800,26,Reviewed,800
+801,26,Reviewed,801
+802,26,Reviewed,802
+803,26,Reviewed,803
+804,27,Reviewed,804
+805,27,Reviewed,805
+806,27,Reviewed,806
+807,27,Reviewed,807
+808,27,Reviewed,808
+809,27,Reviewed,809
+810,27,Reviewed,810
+811,27,Reviewed,811
+812,27,Reviewed,812
+813,27,Reviewed,812
+814,27,Joint ownership,
+815,27,Housing cooperative,
+816,27,Housing cooperative,
+817,27,Housing cooperative,
+818,27,Housing cooperative,
+819,27,Housing cooperative,
+820,27,Housing cooperative,
+821,27,"Association, foundation or religious body",
+822,27,Reviewed,822
+823,27,Reviewed,822
+824,27,"Association, foundation or religious body",
+825,27,"Association, foundation or religious body",
+826,27,"Association, foundation or religious body",
+827,27,Reviewed,827
+828,27,"Association, foundation or religious body",
+829,27,Joint ownership,
+830,27,Reviewed,830
+831,27,Reviewed,831
+832,27,Reviewed,832
+833,27,Reviewed,833
+834,27,Reviewed,834
+835,28,Individual,
+836,28,Reviewed,836
+837,28,"Association, foundation or religious body",
+838,28,Individual,
+839,28,"Association, foundation or religious body",
+840,28,Reviewed,840
+841,28,"Association, foundation or religious body",
+842,28,Reviewed,842
+843,28,Reviewed,843
+844,28,Reviewed,844
+845,28,Reviewed,845
+846,28,Reviewed,846
+847,28,Reviewed,847
+848,28,Reviewed,848
+849,28,Reviewed,849
+850,28,Reviewed,850
+851,28,Reviewed,851
+852,28,Reviewed,852
+853,28,Individual,
+854,28,Individual,
+855,28,Individual,
+856,28,Individual,
+857,28,Reviewed,857
+858,28,"Association, foundation or religious body",
+859,28,Reviewed,859
+860,28,Joint ownership,
+861,28,Reviewed,861
+862,28,"Association, foundation or religious body",
+863,28,Individual,
+864,28,Individual,
+865,28,Individual,
+866,29,Joint ownership,
+867,29,Individual,
+868,29,Individual,
+869,29,Reviewed,869
+870,29,Reviewed,870
+871,29,Individual,
+872,29,Individual,
+873,29,Individual,
+874,29,Joint ownership,
+875,29,Joint ownership,
+876,29,Joint ownership,
+877,29,Reviewed,877
+878,29,Reviewed,878
+879,29,Reviewed,879
+880,29,Reviewed,880
+881,29,Reviewed,881
+882,29,Reviewed,882
+883,29,Reviewed,883
+884,29,Reviewed,884
+885,29,Reviewed,885
+886,29,Reviewed,886
+887,29,Reviewed,887
+888,29,Reviewed,888
+889,29,Reviewed,889
+890,29,Individual,
+891,29,Joint ownership,
+892,29,Individual,
+893,29,Individual,
+894,29,Individual,
+895,29,Reviewed,895
+896,29,Reviewed,896
+897,30,Reviewed,897
+898,30,Reviewed,898
+899,30,Individual,
+900,30,Individual,
+901,30,Reviewed,901
+902,30,Reviewed,902
+903,30,Reviewed,903
+904,30,Reviewed,904
+905,30,Reviewed,905
+906,30,"Association, foundation or religious body",
+907,30,Reviewed,907
+908,30,Individual,
+909,30,Joint ownership,
+910,30,Individual,
+911,30,"Association, foundation or religious body",
+912,30,Reviewed,912
+913,30,Reviewed,913
+914,30,Reviewed,914
+915,30,Reviewed,915
+916,30,Reviewed,916
+917,30,Reviewed,917
+918,30,Reviewed,918
+919,30,Individual,
+920,30,Reviewed,920
+921,30,Joint ownership,
+922,30,Individual,
+923,30,Individual,
+924,30,Reviewed,924
+925,30,Reviewed,925
+926,30,Reviewed,926
+927,30,"Association, foundation or religious body",
+928,31,"Association, foundation or religious body",
+929,31,Reviewed,929
+930,31,Reviewed,930
+931,31,Joint ownership,
+932,31,Individual,
+933,31,"Association, foundation or religious body",
+934,31,"Association, foundation or religious body",
+935,31,Reviewed,935
+936,31,Reviewed,936
+937,31,Reviewed,937
+938,31,Reviewed,938
+939,31,Reviewed,939
+940,31,Reviewed,940
+941,31,Reviewed,941
+942,31,Reviewed,942
+943,31,Joint ownership,
+944,31,Reviewed,944
+945,31,Reviewed,945
+946,31,Joint ownership,
+947,31,Joint ownership,
+948,31,Reviewed,948
+949,31,Individual,
+950,31,"Association, foundation or religious body",
+951,31,Individual,
+952,31,"Association, foundation or religious body",
+953,31,Reviewed,953
+954,31,Reviewed,954
+955,31,Individual,
+956,31,Reviewed,956
+957,31,Reviewed,957
+958,31,Individual,
+959,32,Joint ownership,
+960,32,Individual,
+961,32,Joint ownership,
+962,32,Individual,
+963,32,Reviewed,963
+964,32,Reviewed,964
+965,32,Joint ownership,
+966,32,Individual,
+967,32,Individual,
+968,32,Individual,
+969,32,Joint ownership,
+970,32,Reviewed,970
+971,32,Individual,
+972,32,Reviewed,972
+973,32,Individual,
+974,32,Reviewed,974
+975,32,Individual,
+976,32,Reviewed,976
+977,32,"Association, foundation or religious body",
+978,32,Reviewed,978
+979,32,Reviewed,979
+980,32,Reviewed,980
+981,32,Joint ownership,
+982,32,Individual,
+983,32,Individual,
+984,32,Individual,
+985,32,Individual,
+986,32,Individual,
+987,32,Joint ownership,
+988,32,Individual,
+989,32,Individual,
+990,33,Reviewed,990
+991,33,Reviewed,991
+992,33,Reviewed,992
+993,33,Joint ownership,
+994,33,Individual,
+995,33,Reviewed,995
+996,33,Reviewed,996
+997,33,Reviewed,997
+998,33,Reviewed,998
+999,33,Individual,
+1000,33,Joint ownership,
+1001,33,Reviewed,1001
+1002,33,Reviewed,1002
+1003,33,"Association, foundation or religious body",
+1004,33,Individual,
+1005,33,Joint ownership,
+1006,33,Reviewed,1006
+1007,33,Reviewed,1007
+1008,33,Individual,
+1009,33,Individual,
+1010,33,"Association, foundation or religious body",
+1011,33,"Association, foundation or religious body",
+1012,33,Individual,
+1013,33,Reviewed,1013
+1014,33,Housing cooperative,
+1015,33,Reviewed,1015
+1016,33,Reviewed,1016
+1017,33,Individual,
+1018,33,"Association, foundation or religious body",
+1019,33,Individual,
+1020,33,Reviewed,1020
+1021,34,Individual,
+1022,34,"Association, foundation or religious body",
+1023,34,Reviewed,1023
+1024,34,Reviewed,1024
+1025,34,Reviewed,1025
+1026,34,Reviewed,1026
+1027,34,Reviewed,1027
+1028,34,Reviewed,1028
+1029,34,Reviewed,1029
+1030,34,Joint ownership,
+1031,34,Reviewed,1031
+1032,34,Reviewed,1032
+1033,34,Reviewed,1033
+1034,34,Reviewed,1034
+1035,34,Reviewed,1035
+1036,34,Reviewed,1036
+1037,34,Reviewed,1037
+1038,34,Individual,
+1039,34,Individual,
+1040,34,Joint ownership,
+1041,34,Reviewed,1041
+1042,34,"Association, foundation or religious body",
+1043,34,Reviewed,1043
+1044,34,Reviewed,1044
+1045,34,Reviewed,1045
+1046,34,Reviewed,1046
+1047,34,Reviewed,1047
+1048,34,Reviewed,1048
+1049,34,Reviewed,1049
+1050,34,Reviewed,1050
+1051,34,Reviewed,1051
+1052,35,Reviewed,1052
+1053,35,Reviewed,1053
+1054,35,Reviewed,1054
+1055,35,Reviewed,1055
+1056,35,Reviewed,1056
+1057,35,Reviewed,1057
+1058,35,Reviewed,1058
+1059,35,Reviewed,1059
+1060,35,Reviewed,1060
+1061,35,Reviewed,1061
+1062,35,"Association, foundation or religious body",
+1063,35,Reviewed,1063
+1064,35,Reviewed,1064
+1065,35,Reviewed,1065
+1066,35,Reviewed,1066
+1067,35,Reviewed,1067
+1068,35,Reviewed,1068
+1069,35,Reviewed,1069
+1070,35,Reviewed,1070
+1071,35,Individual,
+1072,35,Joint ownership,
+1073,35,Individual,
+1074,35,Individual,
+1075,35,Joint ownership,
+1076,35,Reviewed,1076
+1077,35,Joint ownership,
+1078,35,Joint ownership,
+1079,35,Joint ownership,
+1080,35,"Association, foundation or religious body",
+1081,35,"Association, foundation or religious body",
+1082,35,Individual,
+1083,36,Joint ownership,
+1084,36,Individual,
+1085,36,"Association, foundation or religious body",
+1086,36,Reviewed,1086
+1087,36,Reviewed,1087
+1088,36,Reviewed,1088
+1089,36,Reviewed,1089
+1090,36,Reviewed,1090
+1091,36,Joint ownership,
+1092,36,Joint ownership,
+1093,36,Joint ownership,
+1094,36,Reviewed,1094
+1095,36,Reviewed,1095
+1096,36,Reviewed,1096
+1097,36,Reviewed,1097
+1098,36,Reviewed,1098
+1099,36,Reviewed,1099
+1100,36,Reviewed,1100
+1101,36,Reviewed,1101
+1102,36,Reviewed,1102
+1103,36,Reviewed,1103
+1104,36,Reviewed,1104
+1105,36,Individual,
+1106,36,Individual,
+1107,36,Individual,
+1108,36,Reviewed,1108
+1109,36,"Association, foundation or religious body",
+1110,36,Reviewed,1110
+1111,36,Reviewed,1111
+1112,36,Individual,
+1113,36,Joint ownership,
+1114,37,Reviewed,1114
+1115,37,Reviewed,1115
+1116,37,Reviewed,1116
+1117,37,Individual,
+1118,37,Individual,
+1119,37,Individual,
+1120,37,Individual,
+1121,37,Individual,
+1122,37,Individual,
+1123,37,Individual,
+1124,37,Individual,
+1125,37,Individual,
+1126,37,Individual,
+1127,37,Joint ownership,
+1128,37,Reviewed,1128
+1129,37,Reviewed,1129
+1130,37,Reviewed,1130
+1131,37,Individual,
+1132,37,Reviewed,1132
+1133,37,Reviewed,1133
+1134,37,Reviewed,1134
+1135,37,Reviewed,1135
+1136,37,"Association, foundation or religious body",
+1137,37,Reviewed,1137
+1138,37,Reviewed,1138
+1139,37,Reviewed,1139
+1140,37,Reviewed,1140
+1141,37,Reviewed,1141
+1142,37,Reviewed,1142
+1143,37,Reviewed,1143
+1144,37,Public body,
+1145,38,Individual,
+1146,38,Reviewed,1146
+1147,38,Reviewed,1147
+1148,38,Individual,
+1149,38,Joint ownership,
+1150,38,Individual,
+1151,38,Individual,
+1152,38,Individual,
+1153,38,Individual,
+1154,38,"Association, foundation or religious body",
+1155,38,Reviewed,1155
+1156,38,Joint ownership,
+1157,38,Reviewed,1157
+1158,38,Reviewed,1158
+1159,38,Individual,
+1160,38,Individual,
+1161,38,Individual,
+1162,38,Reviewed,1162
+1163,38,Individual,
+1164,38,Reviewed,1164
+1165,38,Individual,
+1166,38,Individual,
+1167,38,Individual,
+1168,38,Individual,
+1169,38,Reviewed,1169
+1170,38,Reviewed,1170
+1171,38,Reviewed,1171
+1172,38,Reviewed,1172
+1173,38,Reviewed,1173
+1174,38,Reviewed,1174
+1175,38,Reviewed,1175
+1176,39,Reviewed,1176
+1177,39,Individual,
+1178,39,"Association, foundation or religious body",
+1179,39,Reviewed,1179
+1180,39,Reviewed,1180
+1181,39,Individual,
+1182,39,Individual,
+1183,39,Joint ownership,
+1184,39,Reviewed,1184
+1185,39,Reviewed,1185
+1186,39,Reviewed,1186
+1187,39,Reviewed,1187
+1188,39,Individual,
+1189,39,Reviewed,1189
+1190,39,Reviewed,1190
+1191,39,Joint ownership,
+1192,39,Reviewed,1192
+1193,39,Individual,
+1194,39,Reviewed,1194
+1195,39,Reviewed,1195
+1196,39,"Association, foundation or religious body",
+1197,39,Reviewed,1197
+1198,39,Reviewed,1198
+1199,39,"Association, foundation or religious body",
+1200,39,Individual,
+1201,39,Reviewed,1201
+1202,39,Reviewed,1202
+1203,39,Reviewed,1203
+1204,39,Reviewed,1204
+1205,39,Individual,
+1206,39,Individual,
+1207,40,"Association, foundation or religious body",
+1208,40,Reviewed,1208
+1209,40,"Association, foundation or religious body",
+1210,40,Reviewed,1210
+1211,40,Reviewed,1211
+1212,40,Reviewed,1212
+1213,40,Reviewed,1213
+1214,40,Reviewed,1214
+1215,40,Reviewed,1215
+1216,40,Reviewed,1216
+1217,40,Reviewed,1217
+1218,40,Reviewed,1218
+1219,40,Reviewed,1219
+1220,40,Reviewed,1220
+1221,40,Reviewed,1221
+1222,40,Reviewed,1222
+1223,40,Public body,
+1224,40,Reviewed,1224
+1225,40,Reviewed,1225
+1226,40,Reviewed,1226
+1227,40,Reviewed,1227
+1228,40,Reviewed,1228
+1229,40,"Association, foundation or religious body",
+1230,40,"Association, foundation or religious body",
+1231,40,"Association, foundation or religious body",
+1232,40,"Association, foundation or religious body",
+1233,40,"Association, foundation or religious body",
+1234,40,"Association, foundation or religious body",
+1235,40,"Association, foundation or religious body",
+1236,40,Reviewed,1236
+1237,40,Reviewed,1237
+1238,41,Reviewed,1238
+1239,41,Reviewed,1239
+1240,41,Reviewed,1240
+1241,41,Reviewed,1241
+1242,41,Reviewed,1242
+1243,41,Reviewed,1243
+1244,41,"Association, foundation or religious body",
+1245,41,Reviewed,1245
+1246,41,Reviewed,1246
+1247,41,Reviewed,1246
+1248,41,Reviewed,1248
+1249,41,Reviewed,1249
+1250,41,Reviewed,1250
+1251,41,Reviewed,1251
+1252,41,Reviewed,1252
+1253,41,Reviewed,1253
+1254,41,Reviewed,1254
+1255,41,Reviewed,1255
+1256,41,Individual,
+1257,41,Joint ownership,
+1258,41,Individual,
+1259,41,Individual,
+1260,41,Joint ownership,
+1261,41,Reviewed,1261
+1262,41,Individual,
+1263,41,"Association, foundation or religious body",
+1264,41,Individual,
+1265,41,Reviewed,1265
+1266,41,Reviewed,1266
+1267,41,Reviewed,1267
+1268,41,"Association, foundation or religious body",
+1269,42,"Association, foundation or religious body",
+1270,42,"Association, foundation or religious body",
+1271,42,"Association, foundation or religious body",
+1272,42,Unclear entry,
+1273,42,"Association, foundation or religious body",
+1274,42,Reviewed,1274
+1275,42,"Association, foundation or religious body",
+1276,42,Reviewed,1276
+1277,42,Reviewed,1277
+1278,42,Reviewed,1278
+1279,42,Joint ownership,
+1280,42,Reviewed,1280
+1281,42,"Association, foundation or religious body",
+1282,42,Individual,
+1283,42,Reviewed,1283
+1284,42,Reviewed,1284
+1285,42,Reviewed,1285
+1286,42,Reviewed,1286
+1287,42,Individual,
+1288,42,"Association, foundation or religious body",
+1289,42,Reviewed,1289
+1290,42,Reviewed,1290
+1291,42,Individual,
+1292,42,Joint ownership,
+1293,42,Reviewed,1293
+1294,42,Reviewed,1294
+1295,42,Reviewed,1295
+1296,42,Reviewed,1296
+1297,42,Reviewed,1297
+1298,42,Reviewed,1298
+1299,42,Reviewed,1299
+1300,43,Individual,
+1301,43,Reviewed,1301
+1302,43,Reviewed,1302
+1303,43,Reviewed,1303
+1304,43,Reviewed,1304
+1305,43,Reviewed,1305
+1306,43,Reviewed,1306
+1307,43,Reviewed,1307
+1308,43,Joint ownership,
+1309,43,Reviewed,1309
+1310,43,Reviewed,1310
+1311,43,Reviewed,1311
+1312,43,"Association, foundation or religious body",
+1313,43,Reviewed,1313
+1314,43,Reviewed,1314
+1315,43,Reviewed,1315
+1316,43,Reviewed,1316
+1317,43,Reviewed,1317
+1318,43,Reviewed,1318
+1319,43,Individual,
+1320,43,Individual,
+1321,43,Reviewed,1321
+1322,43,Reviewed,1322
+1323,43,Reviewed,1323
+1324,43,Reviewed,1324
+1325,43,Reviewed,1325
+1326,43,Reviewed,1326
+1327,43,Reviewed,1327
+1328,43,Reviewed,1328
+1329,43,Reviewed,1329
+1330,43,Reviewed,1330
+1331,44,Reviewed,1331
+1332,44,Individual,
+1333,44,Individual,
+1334,44,Reviewed,1334
+1335,44,Reviewed,1335
+1336,44,Reviewed,1336
+1337,44,Reviewed,1337
+1338,44,"Association, foundation or religious body",
+1339,44,Reviewed,1339
+1340,44,Reviewed,1340
+1341,44,Reviewed,1341
+1342,44,"Association, foundation or religious body",
+1343,44,"Association, foundation or religious body",
+1344,44,Reviewed,1344
+1345,44,Individual,
+1346,44,Individual,
+1347,44,Joint ownership,
+1348,44,Joint ownership,
+1349,44,Reviewed,1349
+1350,44,"Association, foundation or religious body",
+1351,44,Individual,
+1352,44,Joint ownership,
+1353,44,Joint ownership,
+1354,44,Reviewed,1354
+1355,44,Reviewed,1355
+1356,44,Reviewed,1356
+1357,44,Reviewed,1357
+1358,44,Reviewed,1358
+1359,44,"Association, foundation or religious body",
+1360,44,Joint ownership,
+1361,44,Individual,
+1362,45,Individual,
+1363,45,Reviewed,1363
+1364,45,Unclear entry,
+1365,45,Reviewed,1365
+1366,45,Reviewed,1366
+1367,45,Reviewed,1367
+1368,45,Reviewed,1368
+1369,45,Reviewed,1369
+1370,45,Reviewed,1370
+1371,45,Reviewed,1371
+1372,45,Housing cooperative,
+1373,45,Individual,
+1374,45,Reviewed,1374
+1375,45,Joint ownership,
+1376,45,Reviewed,1376
+1377,45,Individual,

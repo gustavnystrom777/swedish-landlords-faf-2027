@@ -1,0 +1,31 @@
+sample,step,removed,remaining,companies
+Pooled,Original company-years,0,1670,558
+Pooled,Outside residential letting,203,1467,490
+Pooled,Period other than 12 months or unknown,21,1446,490
+Pooled,Revenue below or at SEK 1.5m,31,1415,489
+Pooled,Missing main figures,249,1166,411
+Pooled,Unusable balance or interest,169,997,374
+Pooled,Debt / revenue outside range,189,808,317
+Pooled,EBITDA margin outside range,69,739,309
+Pooled,Implied rate outside range,51,688,299
+Pooled,Low property share or extreme book multiple,100,588,263
+Pooled,High short-term liabilities,77,511,236
+Pooled,Large investments in group companies,3,508,235
+Pooled,High reported group liabilities,36,472,222
+Pooled,Large non-rental items,43,429,207
+Pooled,Large revenue or debt change,27,402,195
+2025,Original company-years,0,552,552
+2025,Outside residential letting,64,488,488
+2025,Period other than 12 months or unknown,15,473,473
+2025,Revenue below or at SEK 1.5m,0,473,473
+2025,Missing main figures,72,401,401
+2025,Unusable balance or interest,66,335,335
+2025,Debt / revenue outside range,69,266,266
+2025,EBITDA margin outside range,25,241,241
+2025,Implied rate outside range,9,232,232
+2025,Low property share or extreme book multiple,30,202,202
+2025,High short-term liabilities,31,171,171
+2025,Large investments in group companies,1,170,170
+2025,High reported group liabilities,13,157,157
+2025,Large non-rental items,15,142,142
+2025,Large revenue or debt change,10,132,132
